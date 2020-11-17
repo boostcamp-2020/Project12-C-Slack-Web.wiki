@@ -1,4 +1,4 @@
-Welcome to the Project12-C-Slack-Web wiki!
+# Welcome to the Project12-C-Slack-Web wiki!
 
 
 ## Teammate 👨‍👩‍👦‍👦
