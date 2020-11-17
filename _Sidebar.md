@@ -10,7 +10,7 @@
 <p>
 
 - [스크럼 템플릿](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/Daily-Scrum-Template)
-- [2020.11.17 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/Daily-Scrum)
+- [2020.11.17 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201124)
 
 
 </p>
