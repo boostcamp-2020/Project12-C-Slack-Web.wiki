@@ -3,7 +3,7 @@
 
 #### 📃 Documents
 
-- [문서 1]()
+- [기획서](https://docs.google.com/presentation/d/1SgfXLsRqQHmj20M-8Bsgvd27Yyscuue5_aAsQKv5vc8/edit?ts=5fb600f1#slide=id.gac6102aaff_1_34)
 
 
 <details><summary>데일리 스크럼</summary>
