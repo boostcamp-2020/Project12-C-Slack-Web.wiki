@@ -22,3 +22,6 @@
 ## 👨‍👨‍👧‍👦 협업 규칙
 - [그라운드 룰](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코딩 컨벤션](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+## 👨‍👨‍👧‍👦기획서
+- [slack clone 기획서](https://docs.google.com/presentation/d/1SgfXLsRqQHmj20M-8Bsgvd27Yyscuue5_aAsQKv5vc8/edit?ts=5fb600f1#slide=id.gac6102aaff_1_34)
