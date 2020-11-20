@@ -36,7 +36,7 @@
 <details><summary>그룹 회고</summary>
 <p>
 
-- [그룹 회고 예시 1]()
+- [그룹 회고 1](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 </p>
 </details>
