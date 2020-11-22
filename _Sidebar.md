@@ -4,7 +4,7 @@
 #### 📃 Documents
 
 - [기획서](https://docs.google.com/presentation/d/1SgfXLsRqQHmj20M-8Bsgvd27Yyscuue5_aAsQKv5vc8/edit?ts=5fb600f1#slide=id.gac6102aaff_1_34)
-
+- [BackLog](https://docs.google.com/spreadsheets/d/1NoqnmqzMEg5tBmM1zDtrxCoBneDBnM7gNh_32sczB9o/edit#gid=0)
 
 <details><summary>데일리 스크럼</summary>
 <p>
