@@ -17,6 +17,6 @@
 |Question|Answer|
 |:------:|------|
 |어제 한 일|- db schema 완성 <br> - 이번주 할일 issue 등록 <br> - 할 일 분배 <br> - swagger 작성|
-|오늘 할 일|- <br> - <br>|
+|오늘 할 일|- swagger 재작성<br> - github oauth<br>|
 |하고 싶은 말|- |
 ## 참고 자료
