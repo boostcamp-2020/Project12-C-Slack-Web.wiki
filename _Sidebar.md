@@ -39,6 +39,14 @@
 </p>
 </details>
 
+<details><summary>고민거리</summary>
+<p>
+
+- [jwt 관리 및 저장에 대한 고민거리](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/jwt-%EA%B4%80%EB%A6%AC-%EB%B0%8F-%EC%A0%80%EC%9E%A5%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC%EA%B1%B0%EB%A6%AC)
+
+</p>
+</details>
+
 <details><summary>그룹 회고</summary>
 <p>
 
