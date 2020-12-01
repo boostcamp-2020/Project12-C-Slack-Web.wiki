@@ -1,6 +1,6 @@
 ## frontend server
 
-```
+```bash
 server {
         listen 80;
         server_name _;
@@ -27,7 +27,7 @@ server {
 ```
 
 ## backend server
-```
+```bash
 server {
         listen 80 default_server;
 
