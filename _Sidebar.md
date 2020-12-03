@@ -24,6 +24,7 @@
 - [2020.11.30 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201130)
 - [2020.12.01 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201201)
 - [2020.12.02 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201202)
+- [2020.12.03 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201203)
 </p>
 </details>
 
