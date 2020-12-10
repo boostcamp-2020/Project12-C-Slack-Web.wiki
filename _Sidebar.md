@@ -7,6 +7,7 @@
 - [BackLog](https://docs.google.com/spreadsheets/d/1NoqnmqzMEg5tBmM1zDtrxCoBneDBnM7gNh_32sczB9o/edit#gid=0)
 - [nosql 모델링](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/Nosql-%EB%AA%A8%EB%8D%B8%EB%A7%81)
 - [Nginx 설정](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/Nginx-%EC%84%A4%EC%A0%95)
+- [Backend 배포](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/Backend-deploy-shell-script)
 
 <details><summary>데일리 스크럼</summary>
 <p>
