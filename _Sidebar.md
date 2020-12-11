@@ -31,6 +31,7 @@
 - [2020.12.08 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201208)
 - [2020.12.09 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201209)
 - [2020.12.10 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201210)
+- [2020.12.11 스크럼](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/DailyScrum-201211)
 </p>
 </details>
 
