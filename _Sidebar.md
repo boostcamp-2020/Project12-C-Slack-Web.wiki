@@ -48,6 +48,7 @@
 
 - [피어 세션 w2](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-w2)
 - [피어 세션 w3](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-w3)
+- [피어 세션 w4](https://github.com/boostcamp-2020/Project12-C-Slack-Web/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-w4)
 </p>
 </details>
 
