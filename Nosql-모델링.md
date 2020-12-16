@@ -1,6 +1,6 @@
 # nosql 모델링
 
-```json
+```javascript
 // workspace
 {
     "_id": ObjectId("workspace1"),
@@ -11,7 +11,7 @@
 }
 ```
 
-```json
+```javascript
 // user
 {
     "_id": ObjectId("user1"),
@@ -21,7 +21,7 @@
 }
 ```
 
-```json
+```javascript
 // workspaceUserInfo
 {
     "_id": ObjectId("workspaceUserInfoId"),
@@ -40,7 +40,7 @@
     "workSpace": ObjectId("workspace1")
 ```
 
-```json
+```javascript
 //channelConfig
 {
     "_id": ObjectId("channelConfigId"),
@@ -53,7 +53,7 @@
 },
 ```
 
-```json
+```javascript
 // follows
 {
     "_id": ObjectId("followsId"),
@@ -62,7 +62,7 @@
 }
 ```
 
-```json
+```javascript
 // section
 {
     "_id": ObjectId("sectionId"),
@@ -71,7 +71,7 @@
 }
 ```
 
-```json
+```javascript
 // channel
 {
     "_id": ObjectId("channelId1"),
@@ -85,7 +85,7 @@
 }
 ```
 
-```json
+```javascript
 // chat
 {
     "_id": ObjectId("chatId1"),
@@ -100,7 +100,7 @@
 }
 ```
 
-```json
+```javascript
 // file
 {
     "_id": ObjectId("fileId1"),
@@ -112,7 +112,7 @@
 }
 ```
 
-```json
+```javascript
 // reaction
 {
     "_id": ObjectId("reactionId1"),
@@ -122,7 +122,7 @@
 }
 ```
 
-```json
+```javascript
 // userHistory
 {
     "_id": ObjectId("userHistoryId1"),
