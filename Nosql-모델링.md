@@ -3,132 +3,301 @@
 ```javascript
 // workspace
 {
-    "_id": ObjectId("workspace1"),
-    "name": "name",
-    "createAt": "2020-11-23 23:59:15",
-    "creator": ObjectId("userId1"),
-    "profileUrl": "profileUrl"
-}
+  _id: ObjectId,
+  name: {
+    type: String,
+  },
+  creator: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
+  },
+  profileUrl: {
+    type: String,
+  },
+  default_channel: {
+    type: Schema.Types.ObjectId,
+    ref: 'Channel',
+  },
+
+  createdAt: {
+    type: Date,
+  },
+  updatedAt: {
+    type: Date,
+  }
+},
 ```
 
 ```javascript
 // user
 {
-    "_id": ObjectId("user1"),
-    "OAuthId": "",
-    "fullName": "fullName",
-    "isDeleted": false,
+  _id: ObjectId,
+  OAuthId: {
+    type: String,
+  },
+  fullName: {
+    type: String,
+  },
+  isDeleted: {
+    type: Boolean,
+  },
+  profileUrl: {
+    type: String,
+  },
 }
 ```
 
 ```javascript
 // workspaceUserInfo
 {
-    "_id": ObjectId("workspaceUserInfoId"),
-    "title": "title",
-    "fullName": "fullName",
-    "displayName": "displayName",
-    "pause": Date,
-    "phoneNumber": "phoneNumber",
-    "timeZone": "timeZone",
-    "profileUrl": "profileUrl",
-    "status": "status",
-    "expireStatus": "expireStatus",
-    "isAdmin": false,
-    "isActive": true,
-    "userId": ObjectId("userId1"),
-    "workSpace": ObjectId("workspace1")
-```
-
-```javascript
-//channelConfig
-{
-    "_id": ObjectId("channelConfigId"),
-    "workspaceUserInfoId": ObjectId("workspaceUserInfoId"),
-    "channelId":ObjectId("channelId1"),
-    "readChatId": 42,
-    "isMute": false,
-    "notification": 0, // 세가지 상태
-    "sectionId": ObjectId("sectionId")
+  _id: ObjectId,
+  title: {
+    type: String,
+  },
+  fullName: {
+    type: String,
+  },
+  displayName: {
+    type: String,
+  },
+  pause: {
+    type: Date,
+  },
+  phoneNumber: {
+    type: Number,
+  },
+  timeZone: {
+    type: String,
+  },
+  profileUrl: {
+    type: String,
+  },
+  status: {
+    type: String,
+  },
+  expireStatus: {
+    type: Date,
+  },
+  isAdmin: {
+    type: Boolean,
+  },
+  isActive: {
+    type: Boolean,
+  },
+  userId: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
+  },
+  workspaceId: {
+    type: Schema.Types.ObjectId,
+    ref: 'Workspace',
+  },
+  sections: {
+    type: Schema.Types.Array,
+  },
+  createdAt: {
+    type: Date,
+  },
+  updatedAt: {
+    type: Date,
+  }
 },
+
 ```
 
 ```javascript
-// follows
+// follow
 {
-    "_id": ObjectId("followsId"),
-    "workspaceUserInfoId": ObjectId("workspaceUserInfoId"),
-    "chatId": ObjectId("chatId1")
-}
-```
-
-```javascript
-// section
-{
-    "_id": ObjectId("sectionId"),
-    "name": "sectionName",
-    "workspaceUserInfoId": ObjectId("workspaceUserInfoId"),
-}
+  _id: ObjectId,
+  workspaceUserInfoId: {
+    type: Schema.Types.ObjectId,
+    ref: 'WorkspaceUserInfo',
+  },
+  chatId: {
+    type: Schema.Types.ObjectId,
+    ref: 'Chat',
+  },
+  createdAt: {
+    type: Date,
+  },
+  updatedAt: {
+    type: Date,
+  }
+},
 ```
 
 ```javascript
 // channel
 {
-    "_id": ObjectId("channelId1"),
-    "title": "title",
-    "description": "description",
-    "creator": ObjectId("workspaceUserInfo1"),
-    "topic": "topic",
-    "createAt": Date,
-    "channelType": 0, // public, private, DM
-    "isDelete": false
+  _id: ObjectId,
+  title: {
+    type: String,
+    required: true,
+  },
+  description: {
+    type: String,
+  },
+  topic: {
+    type: String,
+  },
+  creator: {
+    type: Schema.Types.ObjectId,
+    ref: 'WorkspaceUserInfo',
+    required: true,
+  },
+  channelType: {
+    type: Number,
+    required: true,
+  },
+  isDeleted: {
+    type: Boolean,
+  },
+  createdAt: {
+    type: Date,
+  },
+  updatedAt: {
+    type: Date,
+  }
+}
+```
+
+```javascript
+//channelConfig
+{
+  _id: ObjectId,
+  workspaceUserInfoId: {
+    type: Schema.Types.ObjectId,
+    ref: 'WorkspaceUserInfo',
+  },
+  channelId: {
+    type: Schema.Types.ObjectId,
+    ref: 'Channel',
+  },
+  readChatId: {
+    type: Schema.Types.ObjectId,
+    ref: 'Chat',
+  },
+  isMute: {
+    type: Boolean,
+  },
+  notification: {
+    type: Number,
+  },
+  sectionName: {
+    type: String,
+  },
+  createdAt: {
+    type: Date,
+  },
+  updatedAt: {
+    type: Date,
+  }
 }
 ```
 
 ```javascript
 // chat
 {
-    "_id": ObjectId("chatId1"),
-    "pinned": true,
-    "createdAt": Date,
-    "editedAt": Date,
-    "contents": "contents",
-    "channel": ObjectId("channelId1"),
-    "creator": ObjectId("workspaceUserInfo1"),
-    "parentId": ObjectId("chatId1") || null,
-    "isDelete": false
+  _id: ObjectId,
+  pinned: {
+    type: Boolean,
+  },
+  contents: {
+    type: String,
+  },
+  channel: {
+    type: Schema.Types.ObjectId,
+    ref: 'Channel',
+  },
+  creator: {
+    type: Schema.Types.ObjectId,
+    ref: 'WorkspaceUserInfo',
+  },
+  parentId: {
+    type: Schema.Types.ObjectId,
+    ref: 'Chat',
+  },
+  isDelete: {
+    type: Boolean,
+    default: false,
+  },
+  createdAt: {
+    type: Date,
+  },
+  updatedAt: {
+    type: Date,
+  }
 }
 ```
 
 ```javascript
 // file
 {
-    "_id": ObjectId("fileId1"),
-    "path": "path",
-    "fileType": "fileType",
-    "name": "name",
-    "createAt": Date,
-    "creator": ObjectId("workspaceUserInfo1")
-}
+  _id: ObjectId,
+  path: {
+    type: String,
+  },
+  fileType: {
+    type: String,
+  },
+  name: {
+    type: String,
+  },
+  originalName: {
+    type: String,
+  },
+  creator: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
+  },
+  createdAt: {
+    type: Date,
+  },
+  updatedAt: {
+    type: Date,
+  }
+},
 ```
 
 ```javascript
 // reaction
 {
-    "_id": ObjectId("reactionId1"),
-    "emoticon": ":happy",
-    "user": ObjectId("workspaceUserInfo1"),
-    "chatId": ObjectId("chatId1")
+  _id: ObjectId,
+  workspaceUserInfoId: {
+    type: Schema.Types.ObjectId,
+    ref: 'WorkspaceUserInfo',
+  },
+  chatId: {
+    type: Schema.Types.ObjectId,
+    ref: 'Chat',
+  },
+  emoticon: {
+    type: String,
+  },
 }
 ```
 
 ```javascript
 // userHistory
 {
-    "_id": ObjectId("userHistoryId1"),
-    "userId": ObjectId("userId"),
-    "workspaceId" : ObjectId("workspaceId"),
-    "path": ObjectId("channelId1"),
-    "createAt": Date
-}
+  _id: ObjectId,
+  userId: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
+  },
+  workspaceId: {
+    type: Schema.Types.ObjectId,
+    ref: 'Workspace',
+  },
+  path: {
+    type: Schema.Types.ObjectId,
+    ref: 'channelId',
+  },
+  createdAt: {
+    type: Date,
+  },
+  updatedAt: {
+    type: Date,
+  }
+},
 ```
