@@ -39,14 +39,6 @@
 </p>
 </details>
 
-<details><summary>스프린트 계획 회의 회의록</summary>
-<p>
-
-- [회의록 예시 1]()
-
-</p>
-</details>
-
 <details><summary>피어 세션</summary>
 <p>
 
